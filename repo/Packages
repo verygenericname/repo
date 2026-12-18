@@ -1550,6 +1550,38 @@ Description: Tweak to add a button on the side of CarPlay to restart it!
 Author: Nathan Senter
 Name: RestartCarPlay
 
+Package: com.nathan.restartcarplay
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: Nathan Senter
+Installed-Size: 344
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.nathan.restartcarplay_1.2_iphoneos-arm.deb
+Size: 9218
+MD5sum: 6b509c1c2bd3878db83047ac49c2a422
+SHA1: 3abe07520023bb6f4eda382002133151be62ad74
+SHA256: dd11bb5e07a67b8bf9fefbf98ad90b91626f379692dc42ee63b7b8c4ba9e6e0e
+Section: Tweaks
+Description: Tweak to add a button on the side of CarPlay to restart it!
+Author: Nathan Senter
+Name: RestartCarPlay
+
+Package: com.nathan.restartcarplay
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: Nathan Senter
+Installed-Size: 344
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.nathan.restartcarplay_1.2_iphoneos-arm64.deb
+Size: 9256
+MD5sum: 3a7a7df3a60fbcad0974b781201c19e9
+SHA1: 2afb21a3e680e7a1470833ef37627b2385235e24
+SHA256: 1c1abf0a85336a2b8957b4cf198b25cd5acb850c84172eb143309c9e714355d1
+Section: Tweaks
+Description: Tweak to add a button on the side of CarPlay to restart it!
+Author: Nathan Senter
+Name: RestartCarPlay
+
 Package: com.nathan.shuddupssh
 Version: 1.0
 Architecture: iphoneos-arm64
