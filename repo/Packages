@@ -641,6 +641,22 @@ Description: A tweak to hide the Dynamic Island on the 14 Pro series when it's n
 Author: Nathan
 Name: DynamicNotLand
 
+Package: com.nathan.dynamicnotland
+Version: 1.2.7
+Architecture: iphoneos-arm64
+Maintainer: Nathan
+Installed-Size: 348
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.nathan.dynamicnotland_1.2.7_iphoneos-arm64.deb
+Size: 12856
+MD5sum: 0e261f0664dc280bde3f4890ff444315
+SHA1: 543ae41c0464c44bc45c5631178038318d4a38e3
+SHA256: 4e3f9bd535820ac7f19da47345fdcf2660fb1119b558d484784c99ae34ff47ed
+Section: Tweaks
+Description: A tweak to hide the Dynamic Island on the 14 Pro series when it's not in use!
+Author: Nathan
+Name: DynamicNotLand
+
 Package: com.nathan.fixsnapper
 Version: 1.0
 Architecture: iphoneos-arm64
