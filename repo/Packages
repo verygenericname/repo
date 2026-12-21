@@ -288,17 +288,17 @@ Author: Nathan, jmpews
 Name: DobbyShim
 
 Package: com.nathan.dobbyshim
-Version: 1.1
+Version: 1.2
 Architecture: iphoneos-arm64
 Maintainer: Nathan
 Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode, ellekit
 Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate, ellekit
 Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
 Filename: ./debs/dobby.deb
-Size: 62888
-MD5sum: 0e92c436f9106c6faaf3ad9afde7dc5d
-SHA1: 60a2a4bc60975ed2fcf816afe79fd2deb2618064
-SHA256: db5fbfb3427e0262ed3593e36c77b48519139ad1ede02b2fb7ade34e20fbffe4
+Size: 69952
+MD5sum: 2fb789789de68b88507c68dc74a2a5c6
+SHA1: e78d4e3b43f42c4919d9ae1370341b7aec52f58e
+SHA256: 95c0483f3557cf57015ec0d21ea9b9d0bed0d9d4bbaa8c977d5c981495b433b1
 Section: Tweak Injection
 Priority: optional
 Description: DobbyHook Substrate Shim
