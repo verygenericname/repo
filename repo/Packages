@@ -1261,6 +1261,22 @@ Description: A Tweak that makes the island look mini when playing music!
 Author: Nathan Senter
 Name: MiniIsland
 
+Package: com.nathan.miniisland
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Maintainer: Nathan Senter
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.nathan.miniisland_1.0.4_iphoneos-arm64.deb
+Size: 5890
+MD5sum: b5447d158ae2a2ae8dee60c8bee0cdee
+SHA1: 4be6ba064feacaec1af9bf0a1bcfbd26e9e962ec
+SHA256: 0cb02072d7c329590295b962703d756e621764a4b389a2c93f85fcfea7d6e17e
+Section: Tweaks
+Description: A Tweak that makes the island look mini when playing music!
+Author: Nathan Senter
+Name: MiniIsland
+
 Package: com.nathan.ngrokios
 Version: 1.0.0
 Architecture: iphoneos-arm
