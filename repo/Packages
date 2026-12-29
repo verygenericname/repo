@@ -1710,6 +1710,22 @@ Description: Stop OpenSSH from telling you it added something to the known hosts
 Author: Nathan Senter
 Name: ShuddupSSH
 
+Package: com.nathan.solariumfixer
+Version: 1.2.5
+Architecture: iphoneos-arm64
+Maintainer: Nathan Senter
+Installed-Size: 240
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.nathan.solariumfixer_1.2.5_iphoneos-arm64.deb
+Size: 31162
+MD5sum: 62973fe65db70abf2ade9560e118ddce
+SHA1: a932b1ebca9621e420081f3bda3f1961b6561dc5
+SHA256: a34dc53036c359c380de63e88986cf840abdaccfddcc61d870c6dc4d26cc4e1a
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: Nathan Senter
+Name: SolariumFixer
+
 Package: com.nathan.tiktokphotocomments
 Version: 0.0.1
 Architecture: iphoneos-arm64
